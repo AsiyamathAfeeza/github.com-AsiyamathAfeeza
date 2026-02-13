@@ -27,7 +27,5 @@ I transform raw data into meaningful insights and build dashboards & predictive 
 ---
 
 ## 📫 Connect With Me
-- LinkedIn: (www.linkedin.com/in/asiyamath-afeeza
-
-)
+- LinkedIn: (www.linkedin.com/in/asiyamath-afeeza)
 - Email: (afeeza2003@gamil.com)
